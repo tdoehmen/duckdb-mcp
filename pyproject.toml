@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duckdb-mcp"
+version = "0.0.1"
+description = "duckdb-mcp"
+readme = "README.md"
+authors = [{ name = "Till Döhmen", email = "till.doehmen@gmail.com" }]
+requires-python = ">=3.8"
